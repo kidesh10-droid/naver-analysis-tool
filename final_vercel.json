@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/api/search", "destination": "/api/search" },
+    { "source": "/api/trend", "destination": "/api/trend" },
+    { "source": "/api/datalab", "destination": "/api/datalab" },
+    { "source": "/api/shopping", "destination": "/api/shopping" }
+  ]
+}
